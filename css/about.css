@@ -906,3 +906,10 @@
         width: 100%;
     }
 }
+/* MAGIC TOUCH - LARGER HEADER LOGO */
+header img {
+    width: 260px !important;
+    max-width: 72vw !important;
+    height: auto !important;
+    object-fit: contain;
+}
