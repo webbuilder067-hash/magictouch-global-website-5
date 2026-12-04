@@ -960,3 +960,51 @@ header img {
     height: auto !important;
     object-fit: contain;
 }
+/* MAGIC TOUCH OFFICE LOCATIONS */
+
+.branch-location-card {
+    background: #fff;
+    padding: 30px;
+    border: 1px solid #e9e1ed;
+    border-top: 4px solid #C99A32;
+    border-radius: 8px;
+    box-shadow: 0 12px 30px rgba(36,16,61,.07);
+}
+
+.branch-location-card h3 {
+    color: #24103D;
+    font-size: 22px;
+    margin-bottom: 22px;
+}
+
+.branch-location-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+}
+
+.branch-location-grid div {
+    background: #f8f5fa;
+    padding: 15px;
+    border-left: 3px solid #C99A32;
+    color: #24103D;
+    font-weight: 700;
+    font-size: 14px;
+}
+
+.branch-location-card p {
+    margin-top: 20px;
+    color: #655d6c;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+@media(max-width:600px) {
+    .branch-location-card {
+        padding: 20px;
+    }
+
+    .branch-location-grid {
+        grid-template-columns: 1fr;
+    }
+}
